@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>嘉兴文化诗词鉴赏伴侣</title>
+    <link rel="stylesheet" href="poetry_style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="title-section">
+                <h1>🏮 嘉兴文化诗词鉴赏伴侣</h1>
+                <p class="subtitle">探索江南水乡的诗意文化</p>
+            </div>
+            <div class="navigation">
+                <button class="nav-btn active" data-section="poetry">诗词鉴赏</button>
+                <button class="nav-btn" data-section="culture">嘉兴文化</button>
+                <button class="nav-btn" data-section="chat">智能对话</button>
+                <button class="nav-btn" data-section="collection">诗词集锦</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- 诗词鉴赏区域 -->
+            <section id="poetry-section" class="content-section active">
+                <div class="poetry-display">
+                    <div class="poem-card">
+                        <div class="poem-header">
+                            <h2 id="poem-title">静夜思</h2>
+                            <span class="poet-name">李白</span>
+                            <span class="dynasty">唐</span>
+                        </div>
+                        <div class="poem-content" id="poem-text">
+                            <p>床前明月光，</p>
+                            <p>疑是地上霜。</p>
+                            <p>举头望明月，</p>
+                            <p>低头思故乡。</p>
+                        </div>
+                    </div>
+
+                    <div class="appreciation-panel">
+                        <h3>📜 诗词鉴赏</h3>
+                        <div id="appreciation-content">
+                            <div class="appreciation-item">
+                                <h4>🎨 意境解读</h4>
+                                <p>诗人在静夜中望月思乡，表达了深深的思乡之情。明月、霜光营造出清冷孤寂的氛围。</p>
+                            </div>
+                            <div class="appreciation-item">
+                                <h4>✨ 艺术手法</h4>
+                                <p>运用了对比、想象等手法。"疑是"二字体现了恍惚的心境，"举头""低头"形成动作对比。</p>
+                            </div>
+                            <div class="appreciation-item">
+                                <h4>🌟 文化内涵</h4>
+                                <p>体现了中华民族深厚的故土情怀，月亮成为思乡的重要文化符号。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poem-controls">
+                    <button class="control-btn" id="prev-poem">上一首</button>
+                    <button class="control-btn" id="random-poem">随机诗词</button>
+                    <button class="control-btn" id="next-poem">下一首</button>
+                </div>
+            </section>
+
+            <!-- 嘉兴文化区域 -->
+            <section id="culture-section" class="content-section">
+                <div class="culture-content">
+                    <div class="culture-header">
+                        <h2>🏛️ 嘉兴文化探索</h2>
+                        <p>江南水乡的文化底蕴</p>
+                    </div>
+
+                    <div class="culture-grid">
+                        <div class="culture-card">
+                            <div class="card-icon">🌸</div>
+                            <h3>嘉兴名胜</h3>
+                            <p>南湖、乌镇、西塘等江南古镇，承载着深厚的历史文化。</p>
+                            <button class="explore-btn" data-topic="places">详细了解</button>
+                        </div>
+
+                        <div class="culture-card">
+                            <div class="card-icon">📚</div>
+                            <h3>文人墨客</h3>
+                            <p>历代文人在嘉兴留下珍贵诗篇，记录江南风情。</p>
+                            <button class="explore-btn" data-topic="poets">详细了解</button>
+                        </div>
+
+                        <div class="culture-card">
+                            <div class="card-icon">🎭</div>
+                            <h3>民俗文化</h3>
+                            <p>嘉兴粽子、皮影戏等传统文化形式丰富多彩。</p>
+                            <button class="explore-btn" data-topic="customs">详细了解</button>
+                        </div>
+
+                        <div class="culture-card">
+                            <div class="card-icon">🌊</div>
+                            <h3>水乡诗韵</h3>
+                            <p>江南水乡独特的地理环境孕育了优美的诗歌传统。</p>
+                            <button class="explore-btn" data-topic="watertown">详细了解</button>
+                        </div>
+                    </div>
+
+                    <div class="culture-detail" id="culture-detail">
+                        <h3 id="culture-detail-title">选择主题探索嘉兴文化</h3>
+                        <div id="culture-detail-content">
+                            <p>点击上方卡片，深入了解嘉兴的文化内涵</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 智能对话区域 -->
+            <section id="chat-section" class="content-section">
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <h2>💬 诗词智能助手</h2>
+                        <p>请随时询问关于诗词和嘉兴文化的问题</p>
+                    </div>
+
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message ai-message">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-content">
+                                您好！我是嘉兴文化诗词鉴赏伴侣。您可以向我询问：<br>
+                                • 诗词的含义和背景<br>
+                                • 嘉兴的历史文化<br>
+                                • 诗词创作技巧<br>
+                                • 文学知识问答
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-area">
+                        <div class="quick-questions">
+                            <button class="quick-btn">这首诗的意思是什么？</button>
+                            <button class="quick-btn">嘉兴有哪些名胜古迹？</button>
+                            <button class="quick-btn">如何理解古诗词？</button>
+                            <button class="quick-btn">推荐一些江南诗词</button>
+                        </div>
+                        <div class="input-container">
+                            <input type="text" id="chat-input" placeholder="请输入您的问题..." maxlength="200">
+                            <button id="send-btn">发送</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 诗词集锦区域 -->
+            <section id="collection-section" class="content-section">
+                <div class="collection-container">
+                    <div class="collection-header">
+                        <h2>📖 经典诗词集锦</h2>
+                        <div class="filter-tabs">
+                            <button class="filter-btn active" data-filter="all">全部</button>
+                            <button class="filter-btn" data-filter="tang">唐诗</button>
+                            <button class="filter-btn" data-filter="song">宋词</button>
+                            <button class="filter-btn" data-filter="jiaxing">嘉兴相关</button>
+                        </div>
+                    </div>
+
+                    <div class="poems-grid" id="poems-grid">
+                        <!-- 动态生成诗词卡片 -->
+                    </div>
+
+                    <div class="load-more">
+                        <button id="load-more-btn" class="control-btn">加载更多</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p>🌸 传承中华诗词文化，弘扬嘉兴地方特色 🌸</p>
+                <p>让诗词之美在现代生活中绽放</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="poetry_ai.js"></script>
+</body>
+</html>

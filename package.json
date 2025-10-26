@@ -1,0 +1,12 @@
+{
+  "name": "jiaxing-poetry-companion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "http-server . -c-1 -p 3000 -o 嘉兴文化诗词鉴赏伴侣智能体.html"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "http-server": "^14.1.1"
+  }
+}
